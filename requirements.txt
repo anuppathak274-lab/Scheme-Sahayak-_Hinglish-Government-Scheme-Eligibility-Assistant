@@ -1,0 +1,12 @@
+# Core (needed for the baseline pipeline, eval and tests)
+numpy>=1.24
+scikit-learn>=1.3
+pytest>=7.0
+
+# Web demo
+streamlit>=1.30
+
+# Optional upgrades (see README: "Upgrading to embeddings + LLM")
+# sentence-transformers>=2.7
+# faiss-cpu>=1.8
+# anthropic>=0.40

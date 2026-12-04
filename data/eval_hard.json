@@ -1,0 +1,10 @@
+[
+ {"query": "mai 22 sal ki hu, bihar se, ghar ki kamai saal ki 1 lakh 20 hazaar", "expect": {"age": 22, "income": 120000, "state": "Bihar"}},
+ {"query": "mera beta 20 saal ka hai padhai kar raha hai, hum SC hain, income 3 lakh", "expect": {"age": 20, "income": 300000, "social_category": "SC"}},
+ {"query": "Delhi me rehti hu, 28 yrs, mahine ki salary 20k, kya koi yojana hai", "expect": {"age": 28, "income": 240000, "state": "Delhi", "gender": "female"}},
+ {"query": "i want to start a dukan but dont have money, 35 age, haryana", "expect": {"age": 35, "state": "Haryana", "occupation": "entrepreneur"}},
+ {"query": "meri maa 63 saal ki hain, bpl card hai, UP", "expect": {"age": 63, "state": "Uttar Pradesh"}},
+ {"query": "i am 30, going up to delhi next week", "expect": {"age": 30, "state": "Delhi"}},
+ {"query": "ladki hu 17 saal, st, jharkhand, class 12 me hu", "expect": {"age": 17, "state": "Jharkhand", "gender": "female", "social_category": "ST"}},
+ {"query": "income is 2.5L per annum, age: 26, from MP", "expect": {"age": 26, "income": 250000, "state": "Madhya Pradesh"}}
+]

@@ -1,0 +1,3016 @@
+[
+ {
+  "query": "I am a street vendor, I am a woman, I am from Maharashtra, meri umar 65 saal hai, ST category, family income 250000. loan chahiye, koi yojana hai?",
+  "topic": "business",
+  "profile": {
+   "age": 65,
+   "income": 250000,
+   "state": "Maharashtra",
+   "gender": "female",
+   "social_category": "ST",
+   "occupation": "vendor"
+  },
+  "expected_ids": [
+   "S12"
+  ]
+ },
+ {
+  "query": "main ladka hoon, main General category se hoon, main karigar hoon, I am from Karnataka, family income 600000, main 28 saal ka hoon. ghar ke liye koi yojana hai?",
+  "topic": "housing",
+  "profile": {
+   "age": 28,
+   "income": 600000,
+   "state": "Karnataka",
+   "gender": "male",
+   "social_category": "General",
+   "occupation": "artisan"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "main mahila hoon, main OBC category se hoon, annual income 120000, I am from Arunachal Pradesh, main thela lagata hoon, meri age 50 hai. Is there a housing scheme for me?",
+  "topic": "housing",
+  "profile": {
+   "age": 50,
+   "income": 120000,
+   "state": "Arunachal Pradesh",
+   "gender": "female",
+   "social_category": "OBC",
+   "occupation": "vendor"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "I am a woman, OBC category, I am a carpenter, ghar ki aay 450000 hai, main 51 saal ka hoon, I am from Maharashtra. Any skill training scheme?",
+  "topic": "employment",
+  "profile": {
+   "age": 51,
+   "income": 450000,
+   "state": "Maharashtra",
+   "gender": "female",
+   "social_category": "OBC",
+   "occupation": "artisan"
+  },
+  "expected_ids": [
+   "S13"
+  ]
+ },
+ {
+  "query": "I am from Delhi, I am a man, main student hoon, main OBC category se hoon, ghar ki aay 96000 hai, age 23. Any skill training scheme?",
+  "topic": "employment",
+  "profile": {
+   "age": 23,
+   "income": 96000,
+   "state": "Delhi",
+   "gender": "male",
+   "social_category": "OBC",
+   "occupation": "student"
+  },
+  "expected_ids": [
+   "S09"
+  ]
+ },
+ {
+  "query": "main General category se hoon, Delhi se hoon, I am 47 years old, mera chota sa business hai, family income 180000, I am a man. loan chahiye, koi yojana hai?",
+  "topic": "business",
+  "profile": {
+   "age": 47,
+   "income": 180000,
+   "state": "Delhi",
+   "gender": "male",
+   "social_category": "General",
+   "occupation": "entrepreneur"
+  },
+  "expected_ids": [
+   "S10"
+  ]
+ },
+ {
+  "query": "meri family ki income 2.5 lakh hai, I am a farmer, I am from Karnataka, main aadmi hoon, main ST category se hoon, main 47 saal ka hoon. Is there a housing scheme for me?",
+  "topic": "housing",
+  "profile": {
+   "age": 47,
+   "income": 250000,
+   "state": "Karnataka",
+   "gender": "male",
+   "social_category": "ST",
+   "occupation": "farmer"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "I am unemployed, I am a man, I am from Maharashtra, ghar ki aay Rs 3,00,000 hai, main EWS category se hoon, main 39 saal ka hoon. Am I eligible for any pension scheme?",
+  "topic": "pension",
+  "profile": {
+   "age": 39,
+   "income": 300000,
+   "state": "Maharashtra",
+   "gender": "male",
+   "social_category": "EWS",
+   "occupation": "unemployed"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "I am unemployed, I am from Bihar, I am a man, family income Rs 2,50,000, main General category se hoon, meri umar 25 saal hai. Is there a health insurance scheme?",
+  "topic": "health",
+  "profile": {
+   "age": 25,
+   "income": 250000,
+   "state": "Bihar",
+   "gender": "male",
+   "social_category": "General",
+   "occupation": "unemployed"
+  },
+  "expected_ids": [
+   "S05"
+  ]
+ },
+ {
+  "query": "ghar ki aay 0.5 lakh hai, I am a farmer, I am a man, I am from UP, age 35, I belong to ST category. ilaj ke liye koi scheme hai?",
+  "topic": "health",
+  "profile": {
+   "age": 35,
+   "income": 50000,
+   "state": "Uttar Pradesh",
+   "gender": "male",
+   "social_category": "ST",
+   "occupation": "farmer"
+  },
+  "expected_ids": [
+   "S05"
+  ]
+ },
+ {
+  "query": "I am unemployed, main mahila hoon, I belong to ST category, I am 31 years old, meri family ki income Rs 1,20,000 hai, Maharashtra mein rehta hoon. training wali koi scheme batao",
+  "topic": "employment",
+  "profile": {
+   "age": 31,
+   "income": 120000,
+   "state": "Maharashtra",
+   "gender": "female",
+   "social_category": "ST",
+   "occupation": "unemployed"
+  },
+  "expected_ids": [
+   "S09"
+  ]
+ },
+ {
+  "query": "meri age 19 hai, ghar ki aay Rs 2,50,000 hai, I live in Haryana, I am a woman, main ST category se hoon, main student hoon. Which scholarship can I get?",
+  "topic": "education",
+  "profile": {
+   "age": 19,
+   "income": 250000,
+   "state": "Haryana",
+   "gender": "female",
+   "social_category": "ST",
+   "occupation": "student"
+  },
+  "expected_ids": [
+   "S06"
+  ]
+ },
+ {
+  "query": "I belong to General category, family income 100000 per month, I am unemployed, main 28 saal ka hoon, main aadmi hoon, I am from Delhi. ghar ke liye koi yojana hai?",
+  "topic": "housing",
+  "profile": {
+   "age": 28,
+   "income": 1200000,
+   "state": "Delhi",
+   "gender": "male",
+   "social_category": "General",
+   "occupation": "unemployed"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "family income Rs 1,80,000, age 26, I live in Karnataka, main ST category se hoon, main thela lagata hoon, I am a man. ilaj ke liye koi scheme hai?",
+  "topic": "health",
+  "profile": {
+   "age": 26,
+   "income": 180000,
+   "state": "Karnataka",
+   "gender": "male",
+   "social_category": "ST",
+   "occupation": "vendor"
+  },
+  "expected_ids": [
+   "S05"
+  ]
+ },
+ {
+  "query": "I am a daily wage worker, Rajasthan se hoon, meri family ki income 96000 hai, main 60 saal ka hoon, SC category, I am a man. Is there a housing scheme for me?",
+  "topic": "housing",
+  "profile": {
+   "age": 60,
+   "income": 96000,
+   "state": "Rajasthan",
+   "gender": "male",
+   "social_category": "SC",
+   "occupation": "worker"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "I am a street vendor, Maharashtra mein rehta hoon, I belong to SC category, meri family ki income 450000 hai, I am a woman, age 49. loan chahiye, koi yojana hai?",
+  "topic": "business",
+  "profile": {
+   "age": 49,
+   "income": 450000,
+   "state": "Maharashtra",
+   "gender": "female",
+   "social_category": "SC",
+   "occupation": "vendor"
+  },
+  "expected_ids": [
+   "S12"
+  ]
+ },
+ {
+  "query": "main student hoon, annual income 10000 per month, Goa mein rehta hoon, age 18, SC category, I am a woman. training wali koi scheme batao",
+  "topic": "employment",
+  "profile": {
+   "age": 18,
+   "income": 120000,
+   "state": "Goa",
+   "gender": "female",
+   "social_category": "SC",
+   "occupation": "student"
+  },
+  "expected_ids": [
+   "S09"
+  ]
+ },
+ {
+  "query": "main EWS category se hoon, I am from Arunachal Pradesh, main 42 saal ka hoon, main ek ladki hoon, ghar ki aay 450000 hai, main kisan hoon. ghar ke liye koi yojana hai?",
+  "topic": "housing",
+  "profile": {
+   "age": 42,
+   "income": 450000,
+   "state": "Arunachal Pradesh",
+   "gender": "female",
+   "social_category": "EWS",
+   "occupation": "farmer"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "I am 38 years old, I am unemployed, Haryana se hoon, main ek ladki hoon, meri family ki income 50000 hai, I belong to ST category. ghar ke liye koi yojana hai?",
+  "topic": "housing",
+  "profile": {
+   "age": 38,
+   "income": 50000,
+   "state": "Haryana",
+   "gender": "female",
+   "social_category": "ST",
+   "occupation": "unemployed"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "main ek ladki hoon, annual income 4.5 lakh, I belong to SC category, I am 54 years old, I am from Karnataka, main karigar hoon. Is there a housing scheme for me?",
+  "topic": "housing",
+  "profile": {
+   "age": 54,
+   "income": 450000,
+   "state": "Karnataka",
+   "gender": "female",
+   "social_category": "SC",
+   "occupation": "artisan"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "Assam se hoon, meri umar 27 saal hai, main student hoon, main EWS category se hoon, I am a man, annual income Rs 2,50,000. training wali koi scheme batao",
+  "topic": "employment",
+  "profile": {
+   "age": 27,
+   "income": 250000,
+   "state": "Assam",
+   "gender": "male",
+   "social_category": "EWS",
+   "occupation": "student"
+  },
+  "expected_ids": [
+   "S09"
+  ]
+ },
+ {
+  "query": "meri umar 49 saal hai, main mazdoor hoon, Gujarat se hoon, annual income 180000, OBC category, I am a man. ilaj ke liye koi scheme hai?",
+  "topic": "health",
+  "profile": {
+   "age": 49,
+   "income": 180000,
+   "state": "Gujarat",
+   "gender": "male",
+   "social_category": "OBC",
+   "occupation": "worker"
+  },
+  "expected_ids": [
+   "S05"
+  ]
+ },
+ {
+  "query": "Maharashtra se hoon, main thela lagata hoon, main ladka hoon, meri family ki income Rs 1,80,000 hai, OBC category, I am 29 years old. Is there a health insurance scheme?",
+  "topic": "health",
+  "profile": {
+   "age": 29,
+   "income": 180000,
+   "state": "Maharashtra",
+   "gender": "male",
+   "social_category": "OBC",
+   "occupation": "vendor"
+  },
+  "expected_ids": [
+   "S05"
+  ]
+ },
+ {
+  "query": "I am a man, EWS category, I am from Uttar Pradesh, mera chota sa business hai, ghar ki aay 120000 hai, age 39. Can I get a collateral free loan?",
+  "topic": "business",
+  "profile": {
+   "age": 39,
+   "income": 120000,
+   "state": "Uttar Pradesh",
+   "gender": "male",
+   "social_category": "EWS",
+   "occupation": "entrepreneur"
+  },
+  "expected_ids": [
+   "S10"
+  ]
+ },
+ {
+  "query": "main ST category se hoon, main karigar hoon, main ek ladki hoon, family income 180000, meri age 31 hai, I am from Rajasthan. ghar ke liye koi yojana hai?",
+  "topic": "housing",
+  "profile": {
+   "age": 31,
+   "income": 180000,
+   "state": "Rajasthan",
+   "gender": "female",
+   "social_category": "ST",
+   "occupation": "artisan"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "I am a woman, meri age 34 hai, annual income 180000, I am from Karnataka, main kisan hoon, General category. ghar ke liye koi yojana hai?",
+  "topic": "housing",
+  "profile": {
+   "age": 34,
+   "income": 180000,
+   "state": "Karnataka",
+   "gender": "female",
+   "social_category": "General",
+   "occupation": "farmer"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "main aadmi hoon, main EWS category se hoon, I live in Arunachal Pradesh, I am a street vendor, family income 250000, meri umar 43 saal hai. Can I get a collateral free loan?",
+  "topic": "business",
+  "profile": {
+   "age": 43,
+   "income": 250000,
+   "state": "Arunachal Pradesh",
+   "gender": "male",
+   "social_category": "EWS",
+   "occupation": "vendor"
+  },
+  "expected_ids": [
+   "S12"
+  ]
+ },
+ {
+  "query": "Karnataka mein rehta hoon, annual income 25000 per month, main thela lagata hoon, main ladka hoon, meri age 48 hai, I belong to OBC category. loan chahiye, koi yojana hai?",
+  "topic": "business",
+  "profile": {
+   "age": 48,
+   "income": 300000,
+   "state": "Karnataka",
+   "gender": "male",
+   "social_category": "OBC",
+   "occupation": "vendor"
+  },
+  "expected_ids": [
+   "S12"
+  ]
+ },
+ {
+  "query": "main aadmi hoon, I am a student, Chhattisgarh mein rehta hoon, meri family ki income Rs 6,00,000 hai, main SC category se hoon, main 24 saal ka hoon. ghar ke liye koi yojana hai?",
+  "topic": "housing",
+  "profile": {
+   "age": 24,
+   "income": 600000,
+   "state": "Chhattisgarh",
+   "gender": "male",
+   "social_category": "SC",
+   "occupation": "student"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "main 44 saal ka hoon, main mazdoor hoon, ghar ki aay 300000 hai, main aadmi hoon, main SC category se hoon, Haryana mein rehta hoon. Is there a health insurance scheme?",
+  "topic": "health",
+  "profile": {
+   "age": 44,
+   "income": 300000,
+   "state": "Haryana",
+   "gender": "male",
+   "social_category": "SC",
+   "occupation": "worker"
+  },
+  "expected_ids": [
+   "S05"
+  ]
+ },
+ {
+  "query": "meri family ki income 8000 per month hai, I am 24 years old, main student hoon, I am a woman, main General category se hoon, Andhra Pradesh se hoon. mere liye koi yojana hai?",
+  "topic": "women",
+  "profile": {
+   "age": 24,
+   "income": 96000,
+   "state": "Andhra Pradesh",
+   "gender": "female",
+   "social_category": "General",
+   "occupation": "student"
+  },
+  "expected_ids": [
+   "S16"
+  ]
+ },
+ {
+  "query": "main berozgar hoon, meri umar 27 saal hai, Karnataka se hoon, I am a woman, meri family ki income 300000 hai, I belong to ST category. Any skill training scheme?",
+  "topic": "employment",
+  "profile": {
+   "age": 27,
+   "income": 300000,
+   "state": "Karnataka",
+   "gender": "female",
+   "social_category": "ST",
+   "occupation": "unemployed"
+  },
+  "expected_ids": [
+   "S09"
+  ]
+ },
+ {
+  "query": "meri umar 47 saal hai, I belong to EWS category, meri family ki income 2.5 lakh hai, Chhattisgarh mein rehta hoon, main ek ladki hoon, mera chota sa business hai. Is there a health insurance scheme?",
+  "topic": "health",
+  "profile": {
+   "age": 47,
+   "income": 250000,
+   "state": "Chhattisgarh",
+   "gender": "female",
+   "social_category": "EWS",
+   "occupation": "entrepreneur"
+  },
+  "expected_ids": [
+   "S05"
+  ]
+ },
+ {
+  "query": "I belong to ST category, annual income 180000, I am a carpenter, meri umar 36 saal hai, main aadmi hoon, I am from Assam. Is there a housing scheme for me?",
+  "topic": "housing",
+  "profile": {
+   "age": 36,
+   "income": 180000,
+   "state": "Assam",
+   "gender": "male",
+   "social_category": "ST",
+   "occupation": "artisan"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "annual income 450000, I live in Bihar, main ST category se hoon, main kisan hoon, main ek ladki hoon, meri umar 65 saal hai. fasal bima jaisi koi yojana hai?",
+  "topic": "agriculture",
+  "profile": {
+   "age": 65,
+   "income": 450000,
+   "state": "Bihar",
+   "gender": "female",
+   "social_category": "ST",
+   "occupation": "farmer"
+  },
+  "expected_ids": [
+   "S01",
+   "S02",
+   "S03"
+  ]
+ },
+ {
+  "query": "meri age 65 hai, ghar ki aay 2.5 lakh hai, OBC category, I live in Assam, main aadmi hoon, I run a small business. Can I get a collateral free loan?",
+  "topic": "business",
+  "profile": {
+   "age": 65,
+   "income": 250000,
+   "state": "Assam",
+   "gender": "male",
+   "social_category": "OBC",
+   "occupation": "entrepreneur"
+  },
+  "expected_ids": [
+   "S10"
+  ]
+ },
+ {
+  "query": "I am from Karnataka, age 60, main EWS category se hoon, ghar ki aay Rs 12,00,000 hai, I run a small business, main mahila hoon. loan chahiye, koi yojana hai?",
+  "topic": "business",
+  "profile": {
+   "age": 60,
+   "income": 1200000,
+   "state": "Karnataka",
+   "gender": "female",
+   "social_category": "EWS",
+   "occupation": "entrepreneur"
+  },
+  "expected_ids": [
+   "S10"
+  ]
+ },
+ {
+  "query": "I am a daily wage worker, family income 2.5 lakh, I am a woman, meri age 18 hai, Bihar se hoon, main General category se hoon. Is there a health insurance scheme?",
+  "topic": "health",
+  "profile": {
+   "age": 18,
+   "income": 250000,
+   "state": "Bihar",
+   "gender": "female",
+   "social_category": "General",
+   "occupation": "worker"
+  },
+  "expected_ids": [
+   "S05"
+  ]
+ },
+ {
+  "query": "main student hoon, Goa se hoon, family income 8000 per month, EWS category, main 27 saal ka hoon, main mahila hoon. mere liye koi yojana hai?",
+  "topic": "women",
+  "profile": {
+   "age": 27,
+   "income": 96000,
+   "state": "Goa",
+   "gender": "female",
+   "social_category": "EWS",
+   "occupation": "student"
+  },
+  "expected_ids": [
+   "S16"
+  ]
+ },
+ {
+  "query": "main General category se hoon, mera chota sa business hai, ghar ki aay 96000 hai, Haryana mein rehta hoon, age 45, main ek ladki hoon. ghar ke liye koi yojana hai?",
+  "topic": "housing",
+  "profile": {
+   "age": 45,
+   "income": 96000,
+   "state": "Haryana",
+   "gender": "female",
+   "social_category": "General",
+   "occupation": "entrepreneur"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "I belong to SC category, I am from Delhi, annual income 96000, main mahila hoon, I am 39 years old, main berozgar hoon. Any skill training scheme?",
+  "topic": "employment",
+  "profile": {
+   "age": 39,
+   "income": 96000,
+   "state": "Delhi",
+   "gender": "female",
+   "social_category": "SC",
+   "occupation": "unemployed"
+  },
+  "expected_ids": [
+   "S09"
+  ]
+ },
+ {
+  "query": "I am unemployed, family income Rs 96,000, I live in Assam, meri age 27 hai, main ST category se hoon, I am a woman. Is there a welfare scheme for me?",
+  "topic": "women",
+  "profile": {
+   "age": 27,
+   "income": 96000,
+   "state": "Assam",
+   "gender": "female",
+   "social_category": "ST",
+   "occupation": "unemployed"
+  },
+  "expected_ids": [
+   "S16"
+  ]
+ },
+ {
+  "query": "I am a student, Gujarat se hoon, main mahila hoon, ghar ki aay 3 lakh hai, I belong to ST category, meri umar 20 saal hai. koi pension yojana milegi?",
+  "topic": "pension",
+  "profile": {
+   "age": 20,
+   "income": 300000,
+   "state": "Gujarat",
+   "gender": "female",
+   "social_category": "ST",
+   "occupation": "student"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "meri age 29 hai, I live in Haryana, family income 3 lakh, main berozgar hoon, I belong to SC category, main ek ladki hoon. Am I eligible for any pension scheme?",
+  "topic": "pension",
+  "profile": {
+   "age": 29,
+   "income": 300000,
+   "state": "Haryana",
+   "gender": "female",
+   "social_category": "SC",
+   "occupation": "unemployed"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "meri family ki income 180000 hai, I live in Karnataka, I am a carpenter, main SC category se hoon, main ek ladki hoon, main 20 saal ka hoon. ghar ke liye koi yojana hai?",
+  "topic": "housing",
+  "profile": {
+   "age": 20,
+   "income": 180000,
+   "state": "Karnataka",
+   "gender": "female",
+   "social_category": "SC",
+   "occupation": "artisan"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "Chhattisgarh mein rehta hoon, I am 50 years old, ghar ki aay 12 lakh hai, main karigar hoon, I am a man, main SC category se hoon. training wali koi scheme batao",
+  "topic": "employment",
+  "profile": {
+   "age": 50,
+   "income": 1200000,
+   "state": "Chhattisgarh",
+   "gender": "male",
+   "social_category": "SC",
+   "occupation": "artisan"
+  },
+  "expected_ids": [
+   "S13"
+  ]
+ },
+ {
+  "query": "I am a woman, main 39 saal ka hoon, Delhi se hoon, General category, main thela lagata hoon, annual income 120000. Is there a housing scheme for me?",
+  "topic": "housing",
+  "profile": {
+   "age": 39,
+   "income": 120000,
+   "state": "Delhi",
+   "gender": "female",
+   "social_category": "General",
+   "occupation": "vendor"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "I live in Assam, I run a small business, General category, main aadmi hoon, ghar ki aay 3 lakh hai, I am 30 years old. koi pension yojana milegi?",
+  "topic": "pension",
+  "profile": {
+   "age": 30,
+   "income": 300000,
+   "state": "Assam",
+   "gender": "male",
+   "social_category": "General",
+   "occupation": "entrepreneur"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "main ladka hoon, I live in Rajasthan, main berozgar hoon, main 35 saal ka hoon, I belong to General category, family income 450000. koi pension yojana milegi?",
+  "topic": "pension",
+  "profile": {
+   "age": 35,
+   "income": 450000,
+   "state": "Rajasthan",
+   "gender": "male",
+   "social_category": "General",
+   "occupation": "unemployed"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "meri age 29 hai, I am a man, I belong to ST category, meri family ki income 180000 hai, I live in Gujarat, I am a farmer. Is there a housing scheme for me?",
+  "topic": "housing",
+  "profile": {
+   "age": 29,
+   "income": 180000,
+   "state": "Gujarat",
+   "gender": "male",
+   "social_category": "ST",
+   "occupation": "farmer"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "main aadmi hoon, main 18 saal ka hoon, I am a student, I live in Goa, meri family ki income 10000 per month hai, main SC category se hoon. training wali koi scheme batao",
+  "topic": "employment",
+  "profile": {
+   "age": 18,
+   "income": 120000,
+   "state": "Goa",
+   "gender": "male",
+   "social_category": "SC",
+   "occupation": "student"
+  },
+  "expected_ids": [
+   "S09"
+  ]
+ },
+ {
+  "query": "main OBC category se hoon, I am from Haryana, meri family ki income 8000 per month hai, main thela lagata hoon, I am a woman, meri umar 36 saal hai. Is there a welfare scheme for me?",
+  "topic": "women",
+  "profile": {
+   "age": 36,
+   "income": 96000,
+   "state": "Haryana",
+   "gender": "female",
+   "social_category": "OBC",
+   "occupation": "vendor"
+  },
+  "expected_ids": [
+   "S16"
+  ]
+ },
+ {
+  "query": "family income Rs 50,000, Gujarat mein rehta hoon, mera chota sa business hai, meri age 32 hai, OBC category, main mahila hoon. koi pension yojana milegi?",
+  "topic": "pension",
+  "profile": {
+   "age": 32,
+   "income": 50000,
+   "state": "Gujarat",
+   "gender": "female",
+   "social_category": "OBC",
+   "occupation": "entrepreneur"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "family income 12 lakh, I belong to OBC category, Karnataka se hoon, main ek ladki hoon, main student hoon, main 18 saal ka hoon. Is there a housing scheme for me?",
+  "topic": "housing",
+  "profile": {
+   "age": 18,
+   "income": 1200000,
+   "state": "Karnataka",
+   "gender": "female",
+   "social_category": "OBC",
+   "occupation": "student"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "EWS category, main ladka hoon, I am unemployed, I am from Haryana, meri age 28 hai, family income 10000 per month. koi pension yojana milegi?",
+  "topic": "pension",
+  "profile": {
+   "age": 28,
+   "income": 120000,
+   "state": "Haryana",
+   "gender": "male",
+   "social_category": "EWS",
+   "occupation": "unemployed"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "I am 38 years old, main OBC category se hoon, main berozgar hoon, main mahila hoon, annual income 250000, Gujarat mein rehta hoon. ilaj ke liye koi scheme hai?",
+  "topic": "health",
+  "profile": {
+   "age": 38,
+   "income": 250000,
+   "state": "Gujarat",
+   "gender": "female",
+   "social_category": "OBC",
+   "occupation": "unemployed"
+  },
+  "expected_ids": [
+   "S05"
+  ]
+ },
+ {
+  "query": "main mazdoor hoon, annual income Rs 4,50,000, meri umar 23 saal hai, main General category se hoon, I am a man, I am from Delhi. koi pension yojana milegi?",
+  "topic": "pension",
+  "profile": {
+   "age": 23,
+   "income": 450000,
+   "state": "Delhi",
+   "gender": "male",
+   "social_category": "General",
+   "occupation": "worker"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "I am 39 years old, I live in Bihar, I am unemployed, main ladka hoon, meri family ki income Rs 50,000 hai, I belong to SC category. koi pension yojana milegi?",
+  "topic": "pension",
+  "profile": {
+   "age": 39,
+   "income": 50000,
+   "state": "Bihar",
+   "gender": "male",
+   "social_category": "SC",
+   "occupation": "unemployed"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "meri family ki income 180000 hai, main berozgar hoon, I am a man, I belong to EWS category, Assam mein rehta hoon, I am 40 years old. ghar ke liye koi yojana hai?",
+  "topic": "housing",
+  "profile": {
+   "age": 40,
+   "income": 180000,
+   "state": "Assam",
+   "gender": "male",
+   "social_category": "EWS",
+   "occupation": "unemployed"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "main ladka hoon, I am 40 years old, meri family ki income 120000 hai, Haryana se hoon, main berozgar hoon, General category. Is there a housing scheme for me?",
+  "topic": "housing",
+  "profile": {
+   "age": 40,
+   "income": 120000,
+   "state": "Haryana",
+   "gender": "male",
+   "social_category": "General",
+   "occupation": "unemployed"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "ST category, meri age 21 hai, main aadmi hoon, I am from Andhra Pradesh, main student hoon, ghar ki aay 6 lakh hai. koi pension yojana milegi?",
+  "topic": "pension",
+  "profile": {
+   "age": 21,
+   "income": 600000,
+   "state": "Andhra Pradesh",
+   "gender": "male",
+   "social_category": "ST",
+   "occupation": "student"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "family income 180000, Chhattisgarh se hoon, I am a man, main karigar hoon, meri umar 34 saal hai, I belong to ST category. ilaj ke liye koi scheme hai?",
+  "topic": "health",
+  "profile": {
+   "age": 34,
+   "income": 180000,
+   "state": "Chhattisgarh",
+   "gender": "male",
+   "social_category": "ST",
+   "occupation": "artisan"
+  },
+  "expected_ids": [
+   "S05"
+  ]
+ },
+ {
+  "query": "I am a street vendor, family income Rs 3,00,000, OBC category, I am a woman, Arunachal Pradesh mein rehta hoon, age 26. Is there a housing scheme for me?",
+  "topic": "housing",
+  "profile": {
+   "age": 26,
+   "income": 300000,
+   "state": "Arunachal Pradesh",
+   "gender": "female",
+   "social_category": "OBC",
+   "occupation": "vendor"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "mera chota sa business hai, annual income 96000, main ladka hoon, meri umar 19 saal hai, main ST category se hoon, I am from Karnataka. Is there a housing scheme for me?",
+  "topic": "housing",
+  "profile": {
+   "age": 19,
+   "income": 96000,
+   "state": "Karnataka",
+   "gender": "male",
+   "social_category": "ST",
+   "occupation": "entrepreneur"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "main SC category se hoon, UP mein rehta hoon, I am unemployed, main aadmi hoon, main 29 saal ka hoon, family income 25000 per month. ghar ke liye koi yojana hai?",
+  "topic": "housing",
+  "profile": {
+   "age": 29,
+   "income": 300000,
+   "state": "Uttar Pradesh",
+   "gender": "male",
+   "social_category": "SC",
+   "occupation": "unemployed"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "main 27 saal ka hoon, annual income 1200000, main student hoon, main mahila hoon, Andhra Pradesh mein rehta hoon, I belong to General category. koi pension yojana milegi?",
+  "topic": "pension",
+  "profile": {
+   "age": 27,
+   "income": 1200000,
+   "state": "Andhra Pradesh",
+   "gender": "female",
+   "social_category": "General",
+   "occupation": "student"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "Bihar se hoon, meri umar 16 saal hai, ghar ki aay 4.5 lakh hai, ST category, main aadmi hoon, main student hoon. training wali koi scheme batao",
+  "topic": "employment",
+  "profile": {
+   "age": 16,
+   "income": 450000,
+   "state": "Bihar",
+   "gender": "male",
+   "social_category": "ST",
+   "occupation": "student"
+  },
+  "expected_ids": [
+   "S09"
+  ]
+ },
+ {
+  "query": "main 40 saal ka hoon, I belong to ST category, annual income 250000, I live in Assam, main ladka hoon, I am a carpenter. ghar ke liye koi yojana hai?",
+  "topic": "housing",
+  "profile": {
+   "age": 40,
+   "income": 250000,
+   "state": "Assam",
+   "gender": "male",
+   "social_category": "ST",
+   "occupation": "artisan"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "I am from Karnataka, main OBC category se hoon, main 36 saal ka hoon, family income Rs 12,00,000, main ladka hoon, main berozgar hoon. koi pension yojana milegi?",
+  "topic": "pension",
+  "profile": {
+   "age": 36,
+   "income": 1200000,
+   "state": "Karnataka",
+   "gender": "male",
+   "social_category": "OBC",
+   "occupation": "unemployed"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "meri family ki income 450000 hai, I am 24 years old, main ladka hoon, I belong to SC category, I am a street vendor, Gujarat mein rehta hoon. Am I eligible for any pension scheme?",
+  "topic": "pension",
+  "profile": {
+   "age": 24,
+   "income": 450000,
+   "state": "Gujarat",
+   "gender": "male",
+   "social_category": "SC",
+   "occupation": "vendor"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "main berozgar hoon, annual income Rs 1,20,000, I am 21 years old, Goa se hoon, I belong to OBC category, I am a man. Am I eligible for any pension scheme?",
+  "topic": "pension",
+  "profile": {
+   "age": 21,
+   "income": 120000,
+   "state": "Goa",
+   "gender": "male",
+   "social_category": "OBC",
+   "occupation": "unemployed"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "I belong to EWS category, main ladka hoon, I am from UP, main 18 saal ka hoon, annual income Rs 1,80,000, main student hoon. ghar ke liye koi yojana hai?",
+  "topic": "housing",
+  "profile": {
+   "age": 18,
+   "income": 180000,
+   "state": "Uttar Pradesh",
+   "gender": "male",
+   "social_category": "EWS",
+   "occupation": "student"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "main mahila hoon, meri umar 48 saal hai, I am from Haryana, ghar ki aay Rs 12,00,000 hai, I run a small business, ST category. Can I get a collateral free loan?",
+  "topic": "business",
+  "profile": {
+   "age": 48,
+   "income": 1200000,
+   "state": "Haryana",
+   "gender": "female",
+   "social_category": "ST",
+   "occupation": "entrepreneur"
+  },
+  "expected_ids": [
+   "S10",
+   "S11"
+  ]
+ },
+ {
+  "query": "Karnataka mein rehta hoon, main ladka hoon, family income 0.5 lakh, I am a carpenter, meri umar 37 saal hai, I belong to SC category. ghar ke liye koi yojana hai?",
+  "topic": "housing",
+  "profile": {
+   "age": 37,
+   "income": 50000,
+   "state": "Karnataka",
+   "gender": "male",
+   "social_category": "SC",
+   "occupation": "artisan"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "age 19, main student hoon, I am a woman, Andhra Pradesh se hoon, ST category, ghar ki aay 50000 hai. Which scholarship can I get?",
+  "topic": "education",
+  "profile": {
+   "age": 19,
+   "income": 50000,
+   "state": "Andhra Pradesh",
+   "gender": "female",
+   "social_category": "ST",
+   "occupation": "student"
+  },
+  "expected_ids": [
+   "S06"
+  ]
+ },
+ {
+  "query": "I am unemployed, I belong to OBC category, age 23, Maharashtra mein rehta hoon, family income 50000 per month, main mahila hoon. Am I eligible for any pension scheme?",
+  "topic": "pension",
+  "profile": {
+   "age": 23,
+   "income": 600000,
+   "state": "Maharashtra",
+   "gender": "female",
+   "social_category": "OBC",
+   "occupation": "unemployed"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "age 24, meri family ki income Rs 96,000 hai, main ladka hoon, main ST category se hoon, main berozgar hoon, I live in Goa. ghar ke liye koi yojana hai?",
+  "topic": "housing",
+  "profile": {
+   "age": 24,
+   "income": 96000,
+   "state": "Goa",
+   "gender": "male",
+   "social_category": "ST",
+   "occupation": "unemployed"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "meri age 19 hai, main aadmi hoon, annual income 250000, main karigar hoon, Arunachal Pradesh mein rehta hoon, OBC category. koi pension yojana milegi?",
+  "topic": "pension",
+  "profile": {
+   "age": 19,
+   "income": 250000,
+   "state": "Arunachal Pradesh",
+   "gender": "male",
+   "social_category": "OBC",
+   "occupation": "artisan"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "main ST category se hoon, I am a man, I am from Goa, meri umar 27 saal hai, family income 120000, I am a student. Which scholarship can I get?",
+  "topic": "education",
+  "profile": {
+   "age": 27,
+   "income": 120000,
+   "state": "Goa",
+   "gender": "male",
+   "social_category": "ST",
+   "occupation": "student"
+  },
+  "expected_ids": [
+   "S06"
+  ]
+ },
+ {
+  "query": "main aadmi hoon, ghar ki aay 0.5 lakh hai, main student hoon, I am 24 years old, I am from Assam, I belong to EWS category. Which scholarship can I get?",
+  "topic": "education",
+  "profile": {
+   "age": 24,
+   "income": 50000,
+   "state": "Assam",
+   "gender": "male",
+   "social_category": "EWS",
+   "occupation": "student"
+  },
+  "expected_ids": [
+   "S06"
+  ]
+ },
+ {
+  "query": "I belong to OBC category, age 27, main ladka hoon, Maharashtra mein rehta hoon, family income Rs 1,80,000, I am a farmer. Is there a health insurance scheme?",
+  "topic": "health",
+  "profile": {
+   "age": 27,
+   "income": 180000,
+   "state": "Maharashtra",
+   "gender": "male",
+   "social_category": "OBC",
+   "occupation": "farmer"
+  },
+  "expected_ids": [
+   "S05"
+  ]
+ },
+ {
+  "query": "main mahila hoon, age 20, family income Rs 1,20,000, Gujarat se hoon, ST category, main karigar hoon. Am I eligible for any pension scheme?",
+  "topic": "pension",
+  "profile": {
+   "age": 20,
+   "income": 120000,
+   "state": "Gujarat",
+   "gender": "female",
+   "social_category": "ST",
+   "occupation": "artisan"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "annual income Rs 96,000, main mazdoor hoon, age 22, EWS category, I am from Rajasthan, I am a woman. Am I eligible for any pension scheme?",
+  "topic": "pension",
+  "profile": {
+   "age": 22,
+   "income": 96000,
+   "state": "Rajasthan",
+   "gender": "female",
+   "social_category": "EWS",
+   "occupation": "worker"
+  },
+  "expected_ids": [
+   "S14",
+   "S22"
+  ]
+ },
+ {
+  "query": "main 33 saal ka hoon, ST category, annual income Rs 12,00,000, I run a small business, Bihar mein rehta hoon, I am a man. Am I eligible for any pension scheme?",
+  "topic": "pension",
+  "profile": {
+   "age": 33,
+   "income": 1200000,
+   "state": "Bihar",
+   "gender": "male",
+   "social_category": "ST",
+   "occupation": "entrepreneur"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "age 38, main ladka hoon, main berozgar hoon, Rajasthan mein rehta hoon, annual income 120000, main General category se hoon. ghar ke liye koi yojana hai?",
+  "topic": "housing",
+  "profile": {
+   "age": 38,
+   "income": 120000,
+   "state": "Rajasthan",
+   "gender": "male",
+   "social_category": "General",
+   "occupation": "unemployed"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "main EWS category se hoon, age 36, main mahila hoon, annual income 12 lakh, Bihar mein rehta hoon, I am unemployed. ghar ke liye koi yojana hai?",
+  "topic": "housing",
+  "profile": {
+   "age": 36,
+   "income": 1200000,
+   "state": "Bihar",
+   "gender": "female",
+   "social_category": "EWS",
+   "occupation": "unemployed"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "meri family ki income 12 lakh hai, main ek ladki hoon, main SC category se hoon, Assam mein rehta hoon, I am a carpenter, main 62 saal ka hoon. ghar ke liye koi yojana hai?",
+  "topic": "housing",
+  "profile": {
+   "age": 62,
+   "income": 1200000,
+   "state": "Assam",
+   "gender": "female",
+   "social_category": "SC",
+   "occupation": "artisan"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "main OBC category se hoon, ghar ki aay 96000 hai, main 23 saal ka hoon, Goa mein rehta hoon, I am a farmer, main ek ladki hoon. Is there a health insurance scheme?",
+  "topic": "health",
+  "profile": {
+   "age": 23,
+   "income": 96000,
+   "state": "Goa",
+   "gender": "female",
+   "social_category": "OBC",
+   "occupation": "farmer"
+  },
+  "expected_ids": [
+   "S05"
+  ]
+ },
+ {
+  "query": "I live in Chhattisgarh, main ST category se hoon, meri umar 19 saal hai, main mazdoor hoon, main mahila hoon, meri family ki income 300000 hai. ghar ke liye koi yojana hai?",
+  "topic": "housing",
+  "profile": {
+   "age": 19,
+   "income": 300000,
+   "state": "Chhattisgarh",
+   "gender": "female",
+   "social_category": "ST",
+   "occupation": "worker"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "main 35 saal ka hoon, annual income 96000, main thela lagata hoon, I am a woman, Assam mein rehta hoon, main General category se hoon. Am I eligible for any pension scheme?",
+  "topic": "pension",
+  "profile": {
+   "age": 35,
+   "income": 96000,
+   "state": "Assam",
+   "gender": "female",
+   "social_category": "General",
+   "occupation": "vendor"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "annual income 120000, I am a woman, I live in Delhi, I am 49 years old, mera chota sa business hai, main ST category se hoon. ilaj ke liye koi scheme hai?",
+  "topic": "health",
+  "profile": {
+   "age": 49,
+   "income": 120000,
+   "state": "Delhi",
+   "gender": "female",
+   "social_category": "ST",
+   "occupation": "entrepreneur"
+  },
+  "expected_ids": [
+   "S05"
+  ]
+ },
+ {
+  "query": "family income 50000, main mazdoor hoon, main General category se hoon, I am a man, age 52, I live in Haryana. Is there a housing scheme for me?",
+  "topic": "housing",
+  "profile": {
+   "age": 52,
+   "income": 50000,
+   "state": "Haryana",
+   "gender": "male",
+   "social_category": "General",
+   "occupation": "worker"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "I live in Arunachal Pradesh, I belong to General category, I am a daily wage worker, main 21 saal ka hoon, main aadmi hoon, annual income Rs 3,00,000. Am I eligible for any pension scheme?",
+  "topic": "pension",
+  "profile": {
+   "age": 21,
+   "income": 300000,
+   "state": "Arunachal Pradesh",
+   "gender": "male",
+   "social_category": "General",
+   "occupation": "worker"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "meri umar 18 saal hai, annual income 15000 per month, I am a student, Haryana mein rehta hoon, EWS category, main ladka hoon. koi pension yojana milegi?",
+  "topic": "pension",
+  "profile": {
+   "age": 18,
+   "income": 180000,
+   "state": "Haryana",
+   "gender": "male",
+   "social_category": "EWS",
+   "occupation": "student"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "ghar ki aay 96000 hai, meri umar 18 saal hai, I am a man, main OBC category se hoon, mera chota sa business hai, Goa mein rehta hoon. loan chahiye, koi yojana hai?",
+  "topic": "business",
+  "profile": {
+   "age": 18,
+   "income": 96000,
+   "state": "Goa",
+   "gender": "male",
+   "social_category": "OBC",
+   "occupation": "entrepreneur"
+  },
+  "expected_ids": [
+   "S10"
+  ]
+ },
+ {
+  "query": "main ek ladki hoon, I live in Karnataka, ST category, meri age 47 hai, annual income 0.5 lakh, main mazdoor hoon. Is there a health insurance scheme?",
+  "topic": "health",
+  "profile": {
+   "age": 47,
+   "income": 50000,
+   "state": "Karnataka",
+   "gender": "female",
+   "social_category": "ST",
+   "occupation": "worker"
+  },
+  "expected_ids": [
+   "S05"
+  ]
+ },
+ {
+  "query": "main EWS category se hoon, I am from UP, meri age 63 hai, I run a small business, ghar ki aay 96000 hai, main mahila hoon. loan chahiye, koi yojana hai?",
+  "topic": "business",
+  "profile": {
+   "age": 63,
+   "income": 96000,
+   "state": "Uttar Pradesh",
+   "gender": "female",
+   "social_category": "EWS",
+   "occupation": "entrepreneur"
+  },
+  "expected_ids": [
+   "S10"
+  ]
+ },
+ {
+  "query": "main ST category se hoon, I am 58 years old, main ladka hoon, Karnataka mein rehta hoon, mera chota sa business hai, meri family ki income 120000 hai. Can I get a collateral free loan?",
+  "topic": "business",
+  "profile": {
+   "age": 58,
+   "income": 120000,
+   "state": "Karnataka",
+   "gender": "male",
+   "social_category": "ST",
+   "occupation": "entrepreneur"
+  },
+  "expected_ids": [
+   "S10",
+   "S11"
+  ]
+ },
+ {
+  "query": "I live in Haryana, meri family ki income 250000 hai, OBC category, meri umar 64 saal hai, I am a carpenter, main mahila hoon. Is there a housing scheme for me?",
+  "topic": "housing",
+  "profile": {
+   "age": 64,
+   "income": 250000,
+   "state": "Haryana",
+   "gender": "female",
+   "social_category": "OBC",
+   "occupation": "artisan"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "main OBC category se hoon, family income 120000, I am from Karnataka, I am a man, I am a carpenter, age 38. koi pension yojana milegi?",
+  "topic": "pension",
+  "profile": {
+   "age": 38,
+   "income": 120000,
+   "state": "Karnataka",
+   "gender": "male",
+   "social_category": "OBC",
+   "occupation": "artisan"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "mera chota sa business hai, family income 1200000, main mahila hoon, Arunachal Pradesh se hoon, main 23 saal ka hoon, main OBC category se hoon. Can I get a collateral free loan?",
+  "topic": "business",
+  "profile": {
+   "age": 23,
+   "income": 1200000,
+   "state": "Arunachal Pradesh",
+   "gender": "female",
+   "social_category": "OBC",
+   "occupation": "entrepreneur"
+  },
+  "expected_ids": [
+   "S10"
+  ]
+ },
+ {
+  "query": "annual income 50000, meri age 26 hai, OBC category, I am a farmer, main aadmi hoon, I live in Bihar. ilaj ke liye koi scheme hai?",
+  "topic": "health",
+  "profile": {
+   "age": 26,
+   "income": 50000,
+   "state": "Bihar",
+   "gender": "male",
+   "social_category": "OBC",
+   "occupation": "farmer"
+  },
+  "expected_ids": [
+   "S05"
+  ]
+ },
+ {
+  "query": "I am a student, meri family ki income 0.5 lakh hai, meri age 27 hai, main SC category se hoon, UP mein rehta hoon, I am a woman. Is there a welfare scheme for me?",
+  "topic": "women",
+  "profile": {
+   "age": 27,
+   "income": 50000,
+   "state": "Uttar Pradesh",
+   "gender": "female",
+   "social_category": "SC",
+   "occupation": "student"
+  },
+  "expected_ids": [
+   "S16"
+  ]
+ },
+ {
+  "query": "main mazdoor hoon, Uttar Pradesh mein rehta hoon, main aadmi hoon, I belong to SC category, annual income 120000, I am 33 years old. Is there a housing scheme for me?",
+  "topic": "housing",
+  "profile": {
+   "age": 33,
+   "income": 120000,
+   "state": "Uttar Pradesh",
+   "gender": "male",
+   "social_category": "SC",
+   "occupation": "worker"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "SC category, family income 600000, I am a daily wage worker, main 37 saal ka hoon, I am a woman, I live in Rajasthan. koi pension yojana milegi?",
+  "topic": "pension",
+  "profile": {
+   "age": 37,
+   "income": 600000,
+   "state": "Rajasthan",
+   "gender": "female",
+   "social_category": "SC",
+   "occupation": "worker"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "I live in Haryana, ST category, age 18, I am a farmer, I am a woman, annual income 0.5 lakh. Is there a housing scheme for me?",
+  "topic": "housing",
+  "profile": {
+   "age": 18,
+   "income": 50000,
+   "state": "Haryana",
+   "gender": "female",
+   "social_category": "ST",
+   "occupation": "farmer"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "meri family ki income 3 lakh hai, Maharashtra se hoon, age 29, mera chota sa business hai, main OBC category se hoon, main mahila hoon. ilaj ke liye koi scheme hai?",
+  "topic": "health",
+  "profile": {
+   "age": 29,
+   "income": 300000,
+   "state": "Maharashtra",
+   "gender": "female",
+   "social_category": "OBC",
+   "occupation": "entrepreneur"
+  },
+  "expected_ids": [
+   "S05"
+  ]
+ },
+ {
+  "query": "main ladka hoon, mera chota sa business hai, I am 40 years old, annual income 1200000, I am from Gujarat, OBC category. Am I eligible for any pension scheme?",
+  "topic": "pension",
+  "profile": {
+   "age": 40,
+   "income": 1200000,
+   "state": "Gujarat",
+   "gender": "male",
+   "social_category": "OBC",
+   "occupation": "entrepreneur"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "I am from Assam, ghar ki aay 120000 hai, I am a street vendor, I am a woman, EWS category, meri age 54 hai. Is there a health insurance scheme?",
+  "topic": "health",
+  "profile": {
+   "age": 54,
+   "income": 120000,
+   "state": "Assam",
+   "gender": "female",
+   "social_category": "EWS",
+   "occupation": "vendor"
+  },
+  "expected_ids": [
+   "S05"
+  ]
+ },
+ {
+  "query": "Rajasthan se hoon, main aadmi hoon, ghar ki aay 4.5 lakh hai, I am 26 years old, main ST category se hoon, I am a student. koi pension yojana milegi?",
+  "topic": "pension",
+  "profile": {
+   "age": 26,
+   "income": 450000,
+   "state": "Rajasthan",
+   "gender": "male",
+   "social_category": "ST",
+   "occupation": "student"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "ghar ki aay 300000 hai, meri age 19 hai, I am from Rajasthan, main mahila hoon, main kisan hoon, SC category. fasal bima jaisi koi yojana hai?",
+  "topic": "agriculture",
+  "profile": {
+   "age": 19,
+   "income": 300000,
+   "state": "Rajasthan",
+   "gender": "female",
+   "social_category": "SC",
+   "occupation": "farmer"
+  },
+  "expected_ids": [
+   "S01",
+   "S02",
+   "S03"
+  ]
+ },
+ {
+  "query": "annual income Rs 1,20,000, I live in Uttar Pradesh, age 45, I am a street vendor, OBC category, I am a woman. ghar ke liye koi yojana hai?",
+  "topic": "housing",
+  "profile": {
+   "age": 45,
+   "income": 120000,
+   "state": "Uttar Pradesh",
+   "gender": "female",
+   "social_category": "OBC",
+   "occupation": "vendor"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "main SC category se hoon, annual income 6 lakh, meri age 36 hai, Maharashtra mein rehta hoon, main kisan hoon, I am a woman. Is there a housing scheme for me?",
+  "topic": "housing",
+  "profile": {
+   "age": 36,
+   "income": 600000,
+   "state": "Maharashtra",
+   "gender": "female",
+   "social_category": "SC",
+   "occupation": "farmer"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "Andhra Pradesh mein rehta hoon, I am a man, SC category, I am 54 years old, I am a carpenter, meri family ki income 180000 hai. training wali koi scheme batao",
+  "topic": "employment",
+  "profile": {
+   "age": 54,
+   "income": 180000,
+   "state": "Andhra Pradesh",
+   "gender": "male",
+   "social_category": "SC",
+   "occupation": "artisan"
+  },
+  "expected_ids": [
+   "S13"
+  ]
+ },
+ {
+  "query": "I live in Gujarat, ghar ki aay Rs 2,50,000 hai, meri umar 26 saal hai, main mahila hoon, main SC category se hoon, I am a student. Any skill training scheme?",
+  "topic": "employment",
+  "profile": {
+   "age": 26,
+   "income": 250000,
+   "state": "Gujarat",
+   "gender": "female",
+   "social_category": "SC",
+   "occupation": "student"
+  },
+  "expected_ids": [
+   "S09"
+  ]
+ },
+ {
+  "query": "annual income Rs 4,50,000, main berozgar hoon, main OBC category se hoon, age 22, main ladka hoon, I am from UP. ghar ke liye koi yojana hai?",
+  "topic": "housing",
+  "profile": {
+   "age": 22,
+   "income": 450000,
+   "state": "Uttar Pradesh",
+   "gender": "male",
+   "social_category": "OBC",
+   "occupation": "unemployed"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "Uttar Pradesh se hoon, I am a student, SC category, I am a woman, age 22, meri family ki income 3 lakh hai. Is there a health insurance scheme?",
+  "topic": "health",
+  "profile": {
+   "age": 22,
+   "income": 300000,
+   "state": "Uttar Pradesh",
+   "gender": "female",
+   "social_category": "SC",
+   "occupation": "student"
+  },
+  "expected_ids": [
+   "S05"
+  ]
+ },
+ {
+  "query": "I belong to SC category, main 32 saal ka hoon, main ek ladki hoon, main berozgar hoon, ghar ki aay 450000 hai, Chhattisgarh se hoon. ghar ke liye koi yojana hai?",
+  "topic": "housing",
+  "profile": {
+   "age": 32,
+   "income": 450000,
+   "state": "Chhattisgarh",
+   "gender": "female",
+   "social_category": "SC",
+   "occupation": "unemployed"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "I am a farmer, Maharashtra mein rehta hoon, I am a woman, family income 180000, age 28, I belong to ST category. ilaj ke liye koi scheme hai?",
+  "topic": "health",
+  "profile": {
+   "age": 28,
+   "income": 180000,
+   "state": "Maharashtra",
+   "gender": "female",
+   "social_category": "ST",
+   "occupation": "farmer"
+  },
+  "expected_ids": [
+   "S05"
+  ]
+ },
+ {
+  "query": "main OBC category se hoon, Rajasthan mein rehta hoon, meri family ki income 3 lakh hai, main aadmi hoon, meri age 35 hai, I run a small business. ghar ke liye koi yojana hai?",
+  "topic": "housing",
+  "profile": {
+   "age": 35,
+   "income": 300000,
+   "state": "Rajasthan",
+   "gender": "male",
+   "social_category": "OBC",
+   "occupation": "entrepreneur"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "age 37, main mahila hoon, main OBC category se hoon, I am a street vendor, Chhattisgarh se hoon, meri family ki income Rs 1,20,000 hai. loan chahiye, koi yojana hai?",
+  "topic": "business",
+  "profile": {
+   "age": 37,
+   "income": 120000,
+   "state": "Chhattisgarh",
+   "gender": "female",
+   "social_category": "OBC",
+   "occupation": "vendor"
+  },
+  "expected_ids": [
+   "S12"
+  ]
+ },
+ {
+  "query": "main ek ladki hoon, I am unemployed, age 23, Andhra Pradesh mein rehta hoon, ghar ki aay 10000 per month hai, ST category. Any skill training scheme?",
+  "topic": "employment",
+  "profile": {
+   "age": 23,
+   "income": 120000,
+   "state": "Andhra Pradesh",
+   "gender": "female",
+   "social_category": "ST",
+   "occupation": "unemployed"
+  },
+  "expected_ids": [
+   "S09"
+  ]
+ },
+ {
+  "query": "SC category, main kisan hoon, main 55 saal ka hoon, ghar ki aay Rs 2,50,000 hai, Bihar mein rehta hoon, main mahila hoon. Is there a health insurance scheme?",
+  "topic": "health",
+  "profile": {
+   "age": 55,
+   "income": 250000,
+   "state": "Bihar",
+   "gender": "female",
+   "social_category": "SC",
+   "occupation": "farmer"
+  },
+  "expected_ids": [
+   "S05"
+  ]
+ },
+ {
+  "query": "main mahila hoon, EWS category, family income Rs 50,000, Goa mein rehta hoon, age 19, I am a street vendor. mere liye koi yojana hai?",
+  "topic": "women",
+  "profile": {
+   "age": 19,
+   "income": 50000,
+   "state": "Goa",
+   "gender": "female",
+   "social_category": "EWS",
+   "occupation": "vendor"
+  },
+  "expected_ids": [
+   "S16"
+  ]
+ },
+ {
+  "query": "main mazdoor hoon, I belong to General category, main 30 saal ka hoon, Haryana se hoon, I am a man, ghar ki aay Rs 1,80,000 hai. Is there a housing scheme for me?",
+  "topic": "housing",
+  "profile": {
+   "age": 30,
+   "income": 180000,
+   "state": "Haryana",
+   "gender": "male",
+   "social_category": "General",
+   "occupation": "worker"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "Bihar mein rehta hoon, main ek ladki hoon, main General category se hoon, annual income 600000, main thela lagata hoon, I am 54 years old. loan chahiye, koi yojana hai?",
+  "topic": "business",
+  "profile": {
+   "age": 54,
+   "income": 600000,
+   "state": "Bihar",
+   "gender": "female",
+   "social_category": "General",
+   "occupation": "vendor"
+  },
+  "expected_ids": [
+   "S12"
+  ]
+ },
+ {
+  "query": "Arunachal Pradesh mein rehta hoon, main berozgar hoon, meri family ki income 0.5 lakh hai, I belong to General category, main ek ladki hoon, age 28. training wali koi scheme batao",
+  "topic": "employment",
+  "profile": {
+   "age": 28,
+   "income": 50000,
+   "state": "Arunachal Pradesh",
+   "gender": "female",
+   "social_category": "General",
+   "occupation": "unemployed"
+  },
+  "expected_ids": [
+   "S09"
+  ]
+ },
+ {
+  "query": "I am a man, I belong to OBC category, main kisan hoon, family income 50000, Gujarat mein rehta hoon, I am 32 years old. fasal bima jaisi koi yojana hai?",
+  "topic": "agriculture",
+  "profile": {
+   "age": 32,
+   "income": 50000,
+   "state": "Gujarat",
+   "gender": "male",
+   "social_category": "OBC",
+   "occupation": "farmer"
+  },
+  "expected_ids": [
+   "S01",
+   "S02",
+   "S03"
+  ]
+ },
+ {
+  "query": "main 42 saal ka hoon, ghar ki aay Rs 3,00,000 hai, I am a street vendor, I live in Arunachal Pradesh, EWS category, main ladka hoon. Is there a housing scheme for me?",
+  "topic": "housing",
+  "profile": {
+   "age": 42,
+   "income": 300000,
+   "state": "Arunachal Pradesh",
+   "gender": "male",
+   "social_category": "EWS",
+   "occupation": "vendor"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "main aadmi hoon, meri umar 19 saal hai, annual income 2.5 lakh, I live in Chhattisgarh, main ST category se hoon, main student hoon. Am I eligible for any pension scheme?",
+  "topic": "pension",
+  "profile": {
+   "age": 19,
+   "income": 250000,
+   "state": "Chhattisgarh",
+   "gender": "male",
+   "social_category": "ST",
+   "occupation": "student"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "meri family ki income 0.5 lakh hai, I belong to ST category, I am a farmer, main 21 saal ka hoon, I am a man, I live in Maharashtra. ilaj ke liye koi scheme hai?",
+  "topic": "health",
+  "profile": {
+   "age": 21,
+   "income": 50000,
+   "state": "Maharashtra",
+   "gender": "male",
+   "social_category": "ST",
+   "occupation": "farmer"
+  },
+  "expected_ids": [
+   "S05"
+  ]
+ },
+ {
+  "query": "annual income Rs 1,20,000, main student hoon, I belong to EWS category, I am a woman, Goa se hoon, age 26. Which scholarship can I get?",
+  "topic": "education",
+  "profile": {
+   "age": 26,
+   "income": 120000,
+   "state": "Goa",
+   "gender": "female",
+   "social_category": "EWS",
+   "occupation": "student"
+  },
+  "expected_ids": [
+   "S06"
+  ]
+ },
+ {
+  "query": "I am 51 years old, main mahila hoon, main EWS category se hoon, annual income 96000, main karigar hoon, Haryana se hoon. Any skill training scheme?",
+  "topic": "employment",
+  "profile": {
+   "age": 51,
+   "income": 96000,
+   "state": "Haryana",
+   "gender": "female",
+   "social_category": "EWS",
+   "occupation": "artisan"
+  },
+  "expected_ids": [
+   "S13"
+  ]
+ },
+ {
+  "query": "main kisan hoon, family income 15000 per month, main mahila hoon, I live in Chhattisgarh, I belong to SC category, age 46. fasal bima jaisi koi yojana hai?",
+  "topic": "agriculture",
+  "profile": {
+   "age": 46,
+   "income": 180000,
+   "state": "Chhattisgarh",
+   "gender": "female",
+   "social_category": "SC",
+   "occupation": "farmer"
+  },
+  "expected_ids": [
+   "S01",
+   "S02",
+   "S03"
+  ]
+ },
+ {
+  "query": "Arunachal Pradesh se hoon, family income 3 lakh, I belong to SC category, meri umar 30 saal hai, main mahila hoon, I am a farmer. Am I eligible for any pension scheme?",
+  "topic": "pension",
+  "profile": {
+   "age": 30,
+   "income": 300000,
+   "state": "Arunachal Pradesh",
+   "gender": "female",
+   "social_category": "SC",
+   "occupation": "farmer"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "I am 19 years old, I am a street vendor, family income 600000, SC category, main aadmi hoon, I live in Goa. loan chahiye, koi yojana hai?",
+  "topic": "business",
+  "profile": {
+   "age": 19,
+   "income": 600000,
+   "state": "Goa",
+   "gender": "male",
+   "social_category": "SC",
+   "occupation": "vendor"
+  },
+  "expected_ids": [
+   "S12"
+  ]
+ },
+ {
+  "query": "Gujarat mein rehta hoon, I am a daily wage worker, meri umar 20 saal hai, main OBC category se hoon, family income Rs 96,000, main ek ladki hoon. ilaj ke liye koi scheme hai?",
+  "topic": "health",
+  "profile": {
+   "age": 20,
+   "income": 96000,
+   "state": "Gujarat",
+   "gender": "female",
+   "social_category": "OBC",
+   "occupation": "worker"
+  },
+  "expected_ids": [
+   "S05"
+  ]
+ },
+ {
+  "query": "I am a woman, I am a farmer, main 43 saal ka hoon, meri family ki income 100000 per month hai, Arunachal Pradesh se hoon, OBC category. Is there a housing scheme for me?",
+  "topic": "housing",
+  "profile": {
+   "age": 43,
+   "income": 1200000,
+   "state": "Arunachal Pradesh",
+   "gender": "female",
+   "social_category": "OBC",
+   "occupation": "farmer"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "meri umar 20 saal hai, main ladka hoon, I am unemployed, OBC category, meri family ki income Rs 3,00,000 hai, I live in Andhra Pradesh. ilaj ke liye koi scheme hai?",
+  "topic": "health",
+  "profile": {
+   "age": 20,
+   "income": 300000,
+   "state": "Andhra Pradesh",
+   "gender": "male",
+   "social_category": "OBC",
+   "occupation": "unemployed"
+  },
+  "expected_ids": [
+   "S05"
+  ]
+ },
+ {
+  "query": "I run a small business, I live in Arunachal Pradesh, meri umar 41 saal hai, main ladka hoon, ghar ki aay Rs 96,000 hai, main EWS category se hoon. Is there a housing scheme for me?",
+  "topic": "housing",
+  "profile": {
+   "age": 41,
+   "income": 96000,
+   "state": "Arunachal Pradesh",
+   "gender": "male",
+   "social_category": "EWS",
+   "occupation": "entrepreneur"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "I am a man, I am from Andhra Pradesh, meri umar 39 saal hai, meri family ki income 8000 per month hai, I am a street vendor, EWS category. Is there a housing scheme for me?",
+  "topic": "housing",
+  "profile": {
+   "age": 39,
+   "income": 96000,
+   "state": "Andhra Pradesh",
+   "gender": "male",
+   "social_category": "EWS",
+   "occupation": "vendor"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "Bihar se hoon, meri family ki income Rs 6,00,000 hai, main student hoon, meri umar 23 saal hai, I belong to EWS category, main mahila hoon. koi pension yojana milegi?",
+  "topic": "pension",
+  "profile": {
+   "age": 23,
+   "income": 600000,
+   "state": "Bihar",
+   "gender": "female",
+   "social_category": "EWS",
+   "occupation": "student"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "Haryana mein rehta hoon, meri age 23 hai, main student hoon, SC category, main ek ladki hoon, family income 50000. mere liye koi yojana hai?",
+  "topic": "women",
+  "profile": {
+   "age": 23,
+   "income": 50000,
+   "state": "Haryana",
+   "gender": "female",
+   "social_category": "SC",
+   "occupation": "student"
+  },
+  "expected_ids": [
+   "S16"
+  ]
+ },
+ {
+  "query": "I belong to OBC category, I am 20 years old, family income 96000, main ladka hoon, I am from Rajasthan, I am a student. Is there a housing scheme for me?",
+  "topic": "housing",
+  "profile": {
+   "age": 20,
+   "income": 96000,
+   "state": "Rajasthan",
+   "gender": "male",
+   "social_category": "OBC",
+   "occupation": "student"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "main karigar hoon, meri family ki income 250000 hai, I am a man, I am 34 years old, EWS category, Assam se hoon. Am I eligible for any pension scheme?",
+  "topic": "pension",
+  "profile": {
+   "age": 34,
+   "income": 250000,
+   "state": "Assam",
+   "gender": "male",
+   "social_category": "EWS",
+   "occupation": "artisan"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "Delhi mein rehta hoon, family income 4.5 lakh, main ek ladki hoon, main 48 saal ka hoon, I belong to OBC category, main mazdoor hoon. ghar ke liye koi yojana hai?",
+  "topic": "housing",
+  "profile": {
+   "age": 48,
+   "income": 450000,
+   "state": "Delhi",
+   "gender": "female",
+   "social_category": "OBC",
+   "occupation": "worker"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "I belong to General category, I am a woman, I am a farmer, I live in Maharashtra, meri umar 51 saal hai, meri family ki income 2.5 lakh hai. ghar ke liye koi yojana hai?",
+  "topic": "housing",
+  "profile": {
+   "age": 51,
+   "income": 250000,
+   "state": "Maharashtra",
+   "gender": "female",
+   "social_category": "General",
+   "occupation": "farmer"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "I live in Goa, I belong to SC category, annual income Rs 50,000, meri umar 51 saal hai, I run a small business, I am a woman. ilaj ke liye koi scheme hai?",
+  "topic": "health",
+  "profile": {
+   "age": 51,
+   "income": 50000,
+   "state": "Goa",
+   "gender": "female",
+   "social_category": "SC",
+   "occupation": "entrepreneur"
+  },
+  "expected_ids": [
+   "S05"
+  ]
+ },
+ {
+  "query": "main ladka hoon, main 62 saal ka hoon, I am a carpenter, family income 250000, Maharashtra mein rehta hoon, main SC category se hoon. training wali koi scheme batao",
+  "topic": "employment",
+  "profile": {
+   "age": 62,
+   "income": 250000,
+   "state": "Maharashtra",
+   "gender": "male",
+   "social_category": "SC",
+   "occupation": "artisan"
+  },
+  "expected_ids": [
+   "S13"
+  ]
+ },
+ {
+  "query": "I am a woman, I am from Rajasthan, annual income 180000, main thela lagata hoon, meri age 65 hai, ST category. ghar ke liye koi yojana hai?",
+  "topic": "housing",
+  "profile": {
+   "age": 65,
+   "income": 180000,
+   "state": "Rajasthan",
+   "gender": "female",
+   "social_category": "ST",
+   "occupation": "vendor"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "meri family ki income 120000 hai, meri umar 49 saal hai, I run a small business, main ladka hoon, Haryana mein rehta hoon, I belong to EWS category. ghar ke liye koi yojana hai?",
+  "topic": "housing",
+  "profile": {
+   "age": 49,
+   "income": 120000,
+   "state": "Haryana",
+   "gender": "male",
+   "social_category": "EWS",
+   "occupation": "entrepreneur"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "age 47, I am a farmer, main mahila hoon, family income Rs 3,00,000, I live in Goa, main SC category se hoon. ghar ke liye koi yojana hai?",
+  "topic": "housing",
+  "profile": {
+   "age": 47,
+   "income": 300000,
+   "state": "Goa",
+   "gender": "female",
+   "social_category": "SC",
+   "occupation": "farmer"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "I am unemployed, main aadmi hoon, I belong to OBC category, ghar ki aay 180000 hai, Karnataka se hoon, main 33 saal ka hoon. training wali koi scheme batao",
+  "topic": "employment",
+  "profile": {
+   "age": 33,
+   "income": 180000,
+   "state": "Karnataka",
+   "gender": "male",
+   "social_category": "OBC",
+   "occupation": "unemployed"
+  },
+  "expected_ids": [
+   "S09"
+  ]
+ },
+ {
+  "query": "I am a student, I live in Bihar, I belong to EWS category, annual income 50000, meri umar 18 saal hai, main ladka hoon. koi pension yojana milegi?",
+  "topic": "pension",
+  "profile": {
+   "age": 18,
+   "income": 50000,
+   "state": "Bihar",
+   "gender": "male",
+   "social_category": "EWS",
+   "occupation": "student"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "main 46 saal ka hoon, I am from Rajasthan, main ladka hoon, family income 25000 per month, I run a small business, I belong to OBC category. ilaj ke liye koi scheme hai?",
+  "topic": "health",
+  "profile": {
+   "age": 46,
+   "income": 300000,
+   "state": "Rajasthan",
+   "gender": "male",
+   "social_category": "OBC",
+   "occupation": "entrepreneur"
+  },
+  "expected_ids": [
+   "S05"
+  ]
+ },
+ {
+  "query": "meri age 28 hai, I belong to SC category, annual income 300000, main ladka hoon, I live in Karnataka, mera chota sa business hai. loan chahiye, koi yojana hai?",
+  "topic": "business",
+  "profile": {
+   "age": 28,
+   "income": 300000,
+   "state": "Karnataka",
+   "gender": "male",
+   "social_category": "SC",
+   "occupation": "entrepreneur"
+  },
+  "expected_ids": [
+   "S10",
+   "S11"
+  ]
+ },
+ {
+  "query": "main EWS category se hoon, I am a woman, I am a street vendor, family income 8000 per month, I am from Maharashtra, I am 34 years old. loan chahiye, koi yojana hai?",
+  "topic": "business",
+  "profile": {
+   "age": 34,
+   "income": 96000,
+   "state": "Maharashtra",
+   "gender": "female",
+   "social_category": "EWS",
+   "occupation": "vendor"
+  },
+  "expected_ids": [
+   "S12"
+  ]
+ },
+ {
+  "query": "main 19 saal ka hoon, main mahila hoon, Bihar mein rehta hoon, main student hoon, main SC category se hoon, annual income 10000 per month. kya scholarship milegi?",
+  "topic": "education",
+  "profile": {
+   "age": 19,
+   "income": 120000,
+   "state": "Bihar",
+   "gender": "female",
+   "social_category": "SC",
+   "occupation": "student"
+  },
+  "expected_ids": [
+   "S06",
+   "S07",
+   "S21"
+  ]
+ },
+ {
+  "query": "ghar ki aay Rs 2,50,000 hai, main ladka hoon, I am a carpenter, main General category se hoon, I am 52 years old, I live in Gujarat. ghar ke liye koi yojana hai?",
+  "topic": "housing",
+  "profile": {
+   "age": 52,
+   "income": 250000,
+   "state": "Gujarat",
+   "gender": "male",
+   "social_category": "General",
+   "occupation": "artisan"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "main mahila hoon, meri age 22 hai, annual income 4.5 lakh, main student hoon, EWS category, Maharashtra mein rehta hoon. Any skill training scheme?",
+  "topic": "employment",
+  "profile": {
+   "age": 22,
+   "income": 450000,
+   "state": "Maharashtra",
+   "gender": "female",
+   "social_category": "EWS",
+   "occupation": "student"
+  },
+  "expected_ids": [
+   "S09"
+  ]
+ },
+ {
+  "query": "main SC category se hoon, Haryana se hoon, I am a woman, family income 8000 per month, mera chota sa business hai, age 39. Is there a health insurance scheme?",
+  "topic": "health",
+  "profile": {
+   "age": 39,
+   "income": 96000,
+   "state": "Haryana",
+   "gender": "female",
+   "social_category": "SC",
+   "occupation": "entrepreneur"
+  },
+  "expected_ids": [
+   "S05"
+  ]
+ },
+ {
+  "query": "I am a street vendor, OBC category, main 28 saal ka hoon, I am from Goa, main mahila hoon, meri family ki income Rs 50,000 hai. mere liye koi yojana hai?",
+  "topic": "women",
+  "profile": {
+   "age": 28,
+   "income": 50000,
+   "state": "Goa",
+   "gender": "female",
+   "social_category": "OBC",
+   "occupation": "vendor"
+  },
+  "expected_ids": [
+   "S16"
+  ]
+ },
+ {
+  "query": "UP mein rehta hoon, I am a man, meri family ki income 50000 hai, I belong to General category, I am 33 years old, main karigar hoon. Am I eligible for any pension scheme?",
+  "topic": "pension",
+  "profile": {
+   "age": 33,
+   "income": 50000,
+   "state": "Uttar Pradesh",
+   "gender": "male",
+   "social_category": "General",
+   "occupation": "artisan"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "I am 23 years old, ghar ki aay Rs 12,00,000 hai, EWS category, Haryana se hoon, main ladka hoon, main student hoon. Is there a housing scheme for me?",
+  "topic": "housing",
+  "profile": {
+   "age": 23,
+   "income": 1200000,
+   "state": "Haryana",
+   "gender": "male",
+   "social_category": "EWS",
+   "occupation": "student"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "meri family ki income 25000 per month hai, I belong to OBC category, I live in Goa, main karigar hoon, I am 40 years old, main ladka hoon. Am I eligible for any pension scheme?",
+  "topic": "pension",
+  "profile": {
+   "age": 40,
+   "income": 300000,
+   "state": "Goa",
+   "gender": "male",
+   "social_category": "OBC",
+   "occupation": "artisan"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "ghar ki aay 300000 hai, I live in Goa, main ek ladki hoon, main General category se hoon, main karigar hoon, meri age 33 hai. Any skill training scheme?",
+  "topic": "employment",
+  "profile": {
+   "age": 33,
+   "income": 300000,
+   "state": "Goa",
+   "gender": "female",
+   "social_category": "General",
+   "occupation": "artisan"
+  },
+  "expected_ids": [
+   "S13"
+  ]
+ },
+ {
+  "query": "ghar ki aay 2.5 lakh hai, meri age 57 hai, main thela lagata hoon, UP mein rehta hoon, main aadmi hoon, ST category. loan chahiye, koi yojana hai?",
+  "topic": "business",
+  "profile": {
+   "age": 57,
+   "income": 250000,
+   "state": "Uttar Pradesh",
+   "gender": "male",
+   "social_category": "ST",
+   "occupation": "vendor"
+  },
+  "expected_ids": [
+   "S12"
+  ]
+ },
+ {
+  "query": "I am a carpenter, meri umar 37 saal hai, Maharashtra se hoon, main mahila hoon, ghar ki aay 96000 hai, I belong to SC category. ghar ke liye koi yojana hai?",
+  "topic": "housing",
+  "profile": {
+   "age": 37,
+   "income": 96000,
+   "state": "Maharashtra",
+   "gender": "female",
+   "social_category": "SC",
+   "occupation": "artisan"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "I live in Goa, main karigar hoon, meri family ki income 450000 hai, main General category se hoon, meri umar 44 saal hai, main ladka hoon. Is there a housing scheme for me?",
+  "topic": "housing",
+  "profile": {
+   "age": 44,
+   "income": 450000,
+   "state": "Goa",
+   "gender": "male",
+   "social_category": "General",
+   "occupation": "artisan"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "main berozgar hoon, I am a woman, I am 27 years old, family income 15000 per month, OBC category, I live in Gujarat. koi pension yojana milegi?",
+  "topic": "pension",
+  "profile": {
+   "age": 27,
+   "income": 180000,
+   "state": "Gujarat",
+   "gender": "female",
+   "social_category": "OBC",
+   "occupation": "unemployed"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "main ladka hoon, I am a student, I live in Assam, I am 23 years old, main SC category se hoon, family income Rs 96,000. Any skill training scheme?",
+  "topic": "employment",
+  "profile": {
+   "age": 23,
+   "income": 96000,
+   "state": "Assam",
+   "gender": "male",
+   "social_category": "SC",
+   "occupation": "student"
+  },
+  "expected_ids": [
+   "S09"
+  ]
+ },
+ {
+  "query": "I belong to OBC category, meri age 19 hai, I am unemployed, Assam mein rehta hoon, main mahila hoon, family income 100000 per month. Is there a housing scheme for me?",
+  "topic": "housing",
+  "profile": {
+   "age": 19,
+   "income": 1200000,
+   "state": "Assam",
+   "gender": "female",
+   "social_category": "OBC",
+   "occupation": "unemployed"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "EWS category, ghar ki aay 120000 hai, mera chota sa business hai, age 62, Haryana se hoon, I am a woman. ghar ke liye koi yojana hai?",
+  "topic": "housing",
+  "profile": {
+   "age": 62,
+   "income": 120000,
+   "state": "Haryana",
+   "gender": "female",
+   "social_category": "EWS",
+   "occupation": "entrepreneur"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "I am a woman, main 24 saal ka hoon, OBC category, ghar ki aay 300000 hai, Assam mein rehta hoon, I am unemployed. Am I eligible for any pension scheme?",
+  "topic": "pension",
+  "profile": {
+   "age": 24,
+   "income": 300000,
+   "state": "Assam",
+   "gender": "female",
+   "social_category": "OBC",
+   "occupation": "unemployed"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "main 57 saal ka hoon, I am a street vendor, main ek ladki hoon, I am from Rajasthan, OBC category, ghar ki aay 10000 per month hai. Can I get a collateral free loan?",
+  "topic": "business",
+  "profile": {
+   "age": 57,
+   "income": 120000,
+   "state": "Rajasthan",
+   "gender": "female",
+   "social_category": "OBC",
+   "occupation": "vendor"
+  },
+  "expected_ids": [
+   "S12"
+  ]
+ },
+ {
+  "query": "I am a street vendor, annual income 450000, main OBC category se hoon, I live in Assam, I am a woman, I am 19 years old. Am I eligible for any pension scheme?",
+  "topic": "pension",
+  "profile": {
+   "age": 19,
+   "income": 450000,
+   "state": "Assam",
+   "gender": "female",
+   "social_category": "OBC",
+   "occupation": "vendor"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "I am a man, main SC category se hoon, Maharashtra se hoon, age 29, family income Rs 2,50,000, main berozgar hoon. Is there a health insurance scheme?",
+  "topic": "health",
+  "profile": {
+   "age": 29,
+   "income": 250000,
+   "state": "Maharashtra",
+   "gender": "male",
+   "social_category": "SC",
+   "occupation": "unemployed"
+  },
+  "expected_ids": [
+   "S05"
+  ]
+ },
+ {
+  "query": "Rajasthan se hoon, meri age 27 hai, I run a small business, I belong to EWS category, meri family ki income 450000 hai, main ladka hoon. Am I eligible for any pension scheme?",
+  "topic": "pension",
+  "profile": {
+   "age": 27,
+   "income": 450000,
+   "state": "Rajasthan",
+   "gender": "male",
+   "social_category": "EWS",
+   "occupation": "entrepreneur"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "I am a student, EWS category, I am a man, Haryana se hoon, main 21 saal ka hoon, ghar ki aay Rs 50,000 hai. Any skill training scheme?",
+  "topic": "employment",
+  "profile": {
+   "age": 21,
+   "income": 50000,
+   "state": "Haryana",
+   "gender": "male",
+   "social_category": "EWS",
+   "occupation": "student"
+  },
+  "expected_ids": [
+   "S09"
+  ]
+ },
+ {
+  "query": "I am a man, Andhra Pradesh mein rehta hoon, meri age 29 hai, main ST category se hoon, main thela lagata hoon, meri family ki income 4.5 lakh hai. koi pension yojana milegi?",
+  "topic": "pension",
+  "profile": {
+   "age": 29,
+   "income": 450000,
+   "state": "Andhra Pradesh",
+   "gender": "male",
+   "social_category": "ST",
+   "occupation": "vendor"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "meri umar 47 saal hai, main karigar hoon, main SC category se hoon, family income 50000, main ladka hoon, I live in Maharashtra. Any skill training scheme?",
+  "topic": "employment",
+  "profile": {
+   "age": 47,
+   "income": 50000,
+   "state": "Maharashtra",
+   "gender": "male",
+   "social_category": "SC",
+   "occupation": "artisan"
+  },
+  "expected_ids": [
+   "S13"
+  ]
+ },
+ {
+  "query": "I live in Bihar, family income Rs 50,000, main aadmi hoon, I belong to General category, age 46, I run a small business. ghar ke liye koi yojana hai?",
+  "topic": "housing",
+  "profile": {
+   "age": 46,
+   "income": 50000,
+   "state": "Bihar",
+   "gender": "male",
+   "social_category": "General",
+   "occupation": "entrepreneur"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "main karigar hoon, family income Rs 12,00,000, I am a woman, SC category, meri age 33 hai, I am from Rajasthan. Am I eligible for any pension scheme?",
+  "topic": "pension",
+  "profile": {
+   "age": 33,
+   "income": 1200000,
+   "state": "Rajasthan",
+   "gender": "female",
+   "social_category": "SC",
+   "occupation": "artisan"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "meri age 22 hai, main berozgar hoon, family income 2.5 lakh, I am from Gujarat, I belong to General category, main ladka hoon. Is there a housing scheme for me?",
+  "topic": "housing",
+  "profile": {
+   "age": 22,
+   "income": 250000,
+   "state": "Gujarat",
+   "gender": "male",
+   "social_category": "General",
+   "occupation": "unemployed"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "I am from Andhra Pradesh, main 51 saal ka hoon, main General category se hoon, I am a woman, meri family ki income 6 lakh hai, I am a carpenter. ghar ke liye koi yojana hai?",
+  "topic": "housing",
+  "profile": {
+   "age": 51,
+   "income": 600000,
+   "state": "Andhra Pradesh",
+   "gender": "female",
+   "social_category": "General",
+   "occupation": "artisan"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "annual income Rs 50,000, main berozgar hoon, OBC category, I am 38 years old, I am a woman, I live in Chhattisgarh. ilaj ke liye koi scheme hai?",
+  "topic": "health",
+  "profile": {
+   "age": 38,
+   "income": 50000,
+   "state": "Chhattisgarh",
+   "gender": "female",
+   "social_category": "OBC",
+   "occupation": "unemployed"
+  },
+  "expected_ids": [
+   "S05"
+  ]
+ },
+ {
+  "query": "main student hoon, I belong to SC category, main aadmi hoon, annual income 3 lakh, meri umar 26 saal hai, Andhra Pradesh se hoon. ilaj ke liye koi scheme hai?",
+  "topic": "health",
+  "profile": {
+   "age": 26,
+   "income": 300000,
+   "state": "Andhra Pradesh",
+   "gender": "male",
+   "social_category": "SC",
+   "occupation": "student"
+  },
+  "expected_ids": [
+   "S05"
+  ]
+ },
+ {
+  "query": "I am a street vendor, main OBC category se hoon, Andhra Pradesh se hoon, I am a woman, main 44 saal ka hoon, meri family ki income Rs 96,000 hai. mere liye koi yojana hai?",
+  "topic": "women",
+  "profile": {
+   "age": 44,
+   "income": 96000,
+   "state": "Andhra Pradesh",
+   "gender": "female",
+   "social_category": "OBC",
+   "occupation": "vendor"
+  },
+  "expected_ids": [
+   "S16"
+  ]
+ },
+ {
+  "query": "meri family ki income 600000 hai, main ladka hoon, main OBC category se hoon, I am a carpenter, I am from Goa, I am 39 years old. koi pension yojana milegi?",
+  "topic": "pension",
+  "profile": {
+   "age": 39,
+   "income": 600000,
+   "state": "Goa",
+   "gender": "male",
+   "social_category": "OBC",
+   "occupation": "artisan"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "meri family ki income Rs 6,00,000 hai, main kisan hoon, meri age 24 hai, EWS category, main ladka hoon, I live in Rajasthan. ghar ke liye koi yojana hai?",
+  "topic": "housing",
+  "profile": {
+   "age": 24,
+   "income": 600000,
+   "state": "Rajasthan",
+   "gender": "male",
+   "social_category": "EWS",
+   "occupation": "farmer"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "main karigar hoon, ghar ki aay 96000 hai, OBC category, Gujarat se hoon, age 63, main mahila hoon. mere liye koi yojana hai?",
+  "topic": "women",
+  "profile": {
+   "age": 63,
+   "income": 96000,
+   "state": "Gujarat",
+   "gender": "female",
+   "social_category": "OBC",
+   "occupation": "artisan"
+  },
+  "expected_ids": [
+   "S16"
+  ]
+ },
+ {
+  "query": "age 23, I am a woman, annual income 15000 per month, main thela lagata hoon, ST category, Bihar mein rehta hoon. Am I eligible for any pension scheme?",
+  "topic": "pension",
+  "profile": {
+   "age": 23,
+   "income": 180000,
+   "state": "Bihar",
+   "gender": "female",
+   "social_category": "ST",
+   "occupation": "vendor"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "I am a student, age 22, ghar ki aay 450000 hai, Chhattisgarh se hoon, main ladka hoon, EWS category. training wali koi scheme batao",
+  "topic": "employment",
+  "profile": {
+   "age": 22,
+   "income": 450000,
+   "state": "Chhattisgarh",
+   "gender": "male",
+   "social_category": "EWS",
+   "occupation": "student"
+  },
+  "expected_ids": [
+   "S09"
+  ]
+ },
+ {
+  "query": "meri family ki income 0.5 lakh hai, age 26, Delhi se hoon, main mahila hoon, main ST category se hoon, main mazdoor hoon. mere liye koi yojana hai?",
+  "topic": "women",
+  "profile": {
+   "age": 26,
+   "income": 50000,
+   "state": "Delhi",
+   "gender": "female",
+   "social_category": "ST",
+   "occupation": "worker"
+  },
+  "expected_ids": [
+   "S16"
+  ]
+ },
+ {
+  "query": "family income 450000, main karigar hoon, meri umar 46 saal hai, Gujarat se hoon, I belong to ST category, main mahila hoon. training wali koi scheme batao",
+  "topic": "employment",
+  "profile": {
+   "age": 46,
+   "income": 450000,
+   "state": "Gujarat",
+   "gender": "female",
+   "social_category": "ST",
+   "occupation": "artisan"
+  },
+  "expected_ids": [
+   "S13"
+  ]
+ },
+ {
+  "query": "meri umar 51 saal hai, mera chota sa business hai, family income Rs 96,000, main ladka hoon, I am from Maharashtra, main SC category se hoon. ilaj ke liye koi scheme hai?",
+  "topic": "health",
+  "profile": {
+   "age": 51,
+   "income": 96000,
+   "state": "Maharashtra",
+   "gender": "male",
+   "social_category": "SC",
+   "occupation": "entrepreneur"
+  },
+  "expected_ids": [
+   "S05"
+  ]
+ },
+ {
+  "query": "General category, annual income 2.5 lakh, main 22 saal ka hoon, I am from Rajasthan, main mahila hoon, I am a farmer. Is there a health insurance scheme?",
+  "topic": "health",
+  "profile": {
+   "age": 22,
+   "income": 250000,
+   "state": "Rajasthan",
+   "gender": "female",
+   "social_category": "General",
+   "occupation": "farmer"
+  },
+  "expected_ids": [
+   "S05"
+  ]
+ },
+ {
+  "query": "main mahila hoon, I run a small business, age 20, Delhi se hoon, main General category se hoon, ghar ki aay 25000 per month hai. Am I eligible for any pension scheme?",
+  "topic": "pension",
+  "profile": {
+   "age": 20,
+   "income": 300000,
+   "state": "Delhi",
+   "gender": "female",
+   "social_category": "General",
+   "occupation": "entrepreneur"
+  },
+  "expected_ids": [
+   "S14"
+  ]
+ },
+ {
+  "query": "main kisan hoon, I belong to General category, ghar ki aay 50000 per month hai, I am a man, I live in Rajasthan, age 43. Is there a housing scheme for me?",
+  "topic": "housing",
+  "profile": {
+   "age": 43,
+   "income": 600000,
+   "state": "Rajasthan",
+   "gender": "male",
+   "social_category": "General",
+   "occupation": "farmer"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ },
+ {
+  "query": "annual income 450000, I live in Andhra Pradesh, General category, main mahila hoon, I am unemployed, meri umar 26 saal hai. ghar ke liye koi yojana hai?",
+  "topic": "housing",
+  "profile": {
+   "age": 26,
+   "income": 450000,
+   "state": "Andhra Pradesh",
+   "gender": "female",
+   "social_category": "General",
+   "occupation": "unemployed"
+  },
+  "expected_ids": [
+   "S04"
+  ]
+ }
+]
